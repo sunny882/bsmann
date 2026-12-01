@@ -53,7 +53,7 @@ export default function HomePage() {
                 <Truck className="w-10 h-10 text-pink-700 stroke-[1.5]" />
               </div>
               <div className="text-4xl md:text-5xl font-light text-pink-700">
-                35+
+                43
               </div>
               <p className="mt-3 text-gray-600 tracking-wide">Trucks</p>
             </div>
@@ -64,7 +64,7 @@ export default function HomePage() {
                 <User className="w-10 h-10 text-pink-700 stroke-[1.5]" />
               </div>
               <div className="text-4xl md:text-5xl font-light text-pink-700">
-                40+
+                48
               </div>
               <p className="mt-3 text-gray-600 tracking-wide">Drivers</p>
             </div>
@@ -75,7 +75,7 @@ export default function HomePage() {
                 <Container className="w-10 h-10 text-pink-700 stroke-[1.5]" />
               </div>
               <div className="text-4xl md:text-5xl font-light text-pink-700">
-                40+
+                55
               </div>
               <p className="mt-3 text-gray-600 tracking-wide">Trailers</p>
             </div>
