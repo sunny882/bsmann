@@ -63,7 +63,7 @@ export default function Navbar() {
       `}</style>
 
       {/* Spacer */}
-      <div className="h-[72px] md:h-[120px]" />
+      <div className="h-18 md:h-30" />
 
       {/* Header */}
       <header
@@ -72,7 +72,7 @@ export default function Navbar() {
         }`}
       >
         {/* Top Row */}
-        <div className="relative flex h-[72px] items-center justify-center px-4">
+        <div className="relative flex h-18 items-center justify-center px-4">
           <Link
             href="/"
             onClick={closeMenu}
@@ -95,11 +95,11 @@ export default function Navbar() {
           <button
             onClick={() => setOpen(!open)}
             aria-label="Menu"
-            className="absolute right-4 z-[1000] flex h-10 w-10 flex-col items-center justify-center gap-1 border border-gray-400 md:hidden"
+            className="absolute right-4 z-1000 flex h-10 w-10 flex-col items-center justify-center gap-1 border border-gray-400 md:hidden"
           >
-            <span className="h-[2px] w-5 bg-gray-900"></span>
-            <span className="h-[2px] w-5 bg-gray-900"></span>
-            <span className="h-[2px] w-5 bg-gray-900"></span>
+            <span className="h-0.5 w-5 bg-gray-900"></span>
+            <span className="h-0.5 w-5 bg-gray-900"></span>
+            <span className="h-0.5 w-5 bg-gray-900"></span>
           </button>
         </div>
 
@@ -130,14 +130,14 @@ export default function Navbar() {
 
       {/* Mobile Overlay */}
       <div
-        className={`fixed inset-0 z-[999] bg-white transition-all duration-300 md:hidden ${
+        className={`fixed inset-0 z-999 bg-white transition-all duration-300 md:hidden ${
           open
             ? "translate-x-0 opacity-100"
             : "translate-x-full opacity-0 pointer-events-none"
         }`}
       >
         {/* Mobile Header */}
-        <div className="relative flex h-[72px] items-center justify-center border-b border-gray-300 px-6">
+        <div className="relative flex h-18 items-center justify-center border-b border-gray-300 px-6">
           <span className="text-[14px] font-medium uppercase tracking-[0.22em] text-gray-700">
             Navigation
           </span>
