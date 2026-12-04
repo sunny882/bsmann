@@ -1,0 +1,22 @@
+{
+  "name": "bsmann-news-studio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "deploy": "sanity deploy"
+  },
+  "dependencies": {
+    "@sanity/vision": "^6.27.0",
+    "sanity": "^6.27.0",
+    "styled-components": "^6.7.0"
+  },
+  "overrides": {
+    "js-yaml": "5.5.0",
+    "minimatch": "11.0.10",
+    "smol-toml": "1.9.1",
+    "tar": "8.1.2",
+    "ws": "8.23.1"
+  }
+}
