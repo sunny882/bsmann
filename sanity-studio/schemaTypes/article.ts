@@ -16,10 +16,7 @@ export const article = defineType({
       title: "Slug",
       type: "slug",
       options: { source: "title", maxLength: 96 },
-      validation: (rule) =>
-        rule.required().custom((image) =>
-          image?.asset ? true : "Upload an image before publishing this article.",
-        ),
+      validation: (rule) => rule.required(),
     }),
     defineField({
       name: "excerpt",
@@ -46,7 +43,10 @@ export const article = defineType({
           type: "string",
         }),
       ],
-      validation: (rule) => rule.required(),
+      validation: (rule) =>
+        rule.required().custom((image) =>
+          image?.asset ? true : "Upload an image before publishing this article.",
+        ),
     }),
     defineField({
       name: "imageAlt",
