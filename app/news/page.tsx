@@ -27,7 +27,7 @@ export default async function NewsPage() {
 
   return (
     <main className="bg-white text-[#1f2238]">
-      <section className="bg-[#5f616b] px-4 py-16 text-white md:py-24">
+      <section className="bg-[#303446] px-4 py-16 text-white md:py-24">
         <div className="mx-auto max-w-7xl">
           <p className="text-sm uppercase tracking-[0.25em] text-gray-200">
             BS Mann Trucking Inc
